@@ -1,0 +1,7 @@
+Tabular / Molecular Datasets (.csv)
+
+* CuMiDa (Curated Microarray Database) – Brain Cancer (GSE50161): Available on Kaggle and the CuMiDa portal as a single .csv file (typically < 50 MB). It contains gene expression values for ~130 samples comparing glioblastoma and other brain tumors directly against normal (healthy) brain tissue.
+
+* TCGA-GBM Gene Expression on Zenodo: A single 124 MB .csv file (GBM_gene_exp.csv) containing normalized gene expression profiles for glioblastoma samples alongside a small subset of matched solid normal tissue controls.
+
+* GSE4290 (Sun et al. Brain Tumor Dataset): Available as a small .csv or .txt matrix (< 50 MB). It specifically compares 81 adult glioblastoma samples against 23 non-tumor (healthy/epilepsy control) brain tissue samples (plus astrocytoma and oligodendroglioma rows you can drop).
