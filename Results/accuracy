@@ -1,0 +1,13 @@
+Single Split Accuracy: 0.90
+
+Classification Report:
+               precision    recall  f1-score   support
+
+glioblastoma       1.00      0.86      0.92         7
+      normal       0.75      1.00      0.86         3
+
+    accuracy                           0.90        10
+   macro avg       0.88      0.93      0.89        10
+weighted avg       0.93      0.90      0.90        10
+
+5x10 Repeated CV Accuracy: 0.960 ± 0.062
